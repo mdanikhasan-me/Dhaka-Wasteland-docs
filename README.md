@@ -2,10 +2,10 @@
 
 This repository holds the public documentation for Dhaka Wasteland, a 3D browser game set in Dhaka, Bangladesh.
 
-* [Play Dhaka Wasteland](https://mdanikhasan-me.github.io/Dhaka-Wasteland-source/)
+* [Play Dhaka Wasteland](https://mdanikhasan-me.github.io/Dhaka-Wasteland/)
 * [Project page on mdanikhasan.com](https://mdanikhasan.com/work/dhaka-wasteland/)
 
-The game source code, 3D map build tools, and multiplayer server code live in a separate private repository (`Dhaka-Wasteland-source`).
+The game source code, 3D map build tools, and multiplayer server code live in a separate private repository.
 
 ![Night traffic and lit storefronts at Gulshan 2 in Dhaka Wasteland](./.github/assets/dhaka-wasteland-preview.webp)
 
@@ -49,11 +49,10 @@ Read the guides in `docs/` for how each part works:
 2. [Gameplay, controls, and vehicles](./docs/gameplay-and-vehicles.md) lists all controls for walking, driving, flying, picking vehicles, weather, and mobile play.
 3. [Architecture and rendering](./docs/architecture-and-rendering.md) explains Three.js rendering, Jolt Physics, LOD streaming, sector workers, and the GitHub Pages build.
 4. [Multiplayer and relay](./docs/multiplayer-and-relay.md) explains the Cloudflare Durable Objects relay, the 128-byte binary pose packet, rooms, and traffic sync.
-5. [Credits and licenses](./docs/credits-and-licenses.md) lists the map datasets, 3D models, audio samples, animations, and fonts used in the game.
 
 ## License
 
-This repository is public so people can read the docs and follow the project. You may not copy, reuse, or redistribute original text or game assets without written permission. See [LICENSE](./LICENSE) and [credits and licenses](./docs/credits-and-licenses.md) for third-party terms.
+This repository is public so people can read the docs and follow the project. You may not copy, reuse, or redistribute original text or game assets without written permission. See [LICENSE](./LICENSE) for details.
 
 ## Contact
 

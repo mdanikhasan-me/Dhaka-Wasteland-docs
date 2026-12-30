@@ -37,6 +37,6 @@ Every push to `main` in the private source repo runs the GitHub Pages workflow:
 1. Installs root and relay dependencies with `npm ci --ignore-scripts`.
 2. Runs the multiplayer relay unit tests (`npm test --prefix next/relay`).
 3. Runs `node next/build.mjs site`, which hashes assets, writes content-hashed worker and multiplayer folders, wraps street video clips into `.wdm` files, copies `CREDITS.md`, and writes `revision.txt`.
-4. Uploads `site/` and deploys it to `https://mdanikhasan-me.github.io/Dhaka-Wasteland-source/`.
+4. Uploads `site/` and deploys it to `https://mdanikhasan-me.github.io/Dhaka-Wasteland/`.
 
 The private source repo also has Playwright browser tests for driving clearance, night lighting, bridges, Gulshan screens, touch pads, multiplayer invites, and frame budgets.
